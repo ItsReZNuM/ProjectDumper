@@ -19,9 +19,9 @@ if "%~1"=="" (
 powershell -NoLogo -NoProfile -ExecutionPolicy Bypass -Command ^
   "$root = (Resolve-Path -LiteralPath $env:PROJECT_PATH).Path;" ^
   "$outPath = Join-Path (Get-Location) $env:OUT;" ^
-  "$excludedDirs = @('.git','__pycache__','pycache','venv','.venv','env','node_modules','.idea','.vscode','dist','build','.pytest_cache','.next','Lib','Include','Scripts','site-packages','dist-info','etc');" ^
-  "$excludedFiles = @($env:OUT,'tree.txt','tree_gen.bat','dump_project.bat','.env','.env.local');" ^
-  "$binaryExt = @('.png','.jpg','.jpeg','.gif','.webp','.ico','.pdf','.zip','.rar','.7z','.exe','.dll','.pyd','.pyc','.db','.sqlite','.mp4','.mp3','.wav','.ttf','.woff','.woff2','.otf','.xlsx','.xls','.docx','.pptx');" ^
+  "$excludedDirs = @('.git','.svn','.hg','.idea','.vscode','.vs','.settings','node_modules','bower_components','__pycache__','pycache','venv','.venv','env','.tox','.pytest_cache','target','build','dist','out','bin','obj','packages','vendor','Pods','.gradle','.m2','.next','.nuxt','DerivedData','Release','Debug','Lib','Include','Scripts','site-packages','dist-info');" ^
+  "$excludedFiles = @($env:OUT,'tree.txt','tree_gen.bat','dump_project.bat','dumper.bat','.env','.env.local','.DS_Store','Thumbs.db','package-lock.json','yarn.lock','pnpm-lock.yaml','composer.lock','Cargo.lock','Gemfile.lock');" ^
+  "$binaryExt = @('.png','.jpg','.jpeg','.gif','.webp','.ico','.pdf','.zip','.rar','.7z','.tar','.gz','.exe','.dll','.so','.dylib','.class','.o','.obj','.pyd','.pyc','.db','.sqlite','.sqlite3','.mp4','.mp3','.wav','.ttf','.woff','.woff2','.otf','.eot','.xlsx','.xls','.docx','.doc','.pptx','.ppt');" ^
   "'' | Out-File -LiteralPath $outPath -Encoding utf8;" ^
   "Add-Content -LiteralPath $outPath -Encoding utf8 -Value ('=' * 100);" ^
   "Add-Content -LiteralPath $outPath -Encoding utf8 -Value ('PROJECT DUMP');" ^
@@ -81,7 +81,7 @@ set "CYAN=%ESC%[96m"
 set "RESET=%ESC%[0m"
 
 echo %CYAN% DDDDD    U     U M     M PPPPPP %GREEN%
-echo %CYAN% D   DD   U     U MM   MM P     P%GREEN%
+echo %CYAN% D   DD   U     U MM   MM P    P%GREEN%
 echo %CYAN% D    D   U     U M M M M PPPPPP %GREEN%
 echo %CYAN% D   DD   U     U M  M  M P      %GREEN%
 echo %CYAN% DDDDD     UUUUU  M     M P      %GREEN%
