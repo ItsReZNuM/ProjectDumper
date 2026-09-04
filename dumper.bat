@@ -16,7 +16,7 @@ $outPath = Join-Path (Get-Location) "project_dump.txt"
 
 $excludedDirs = [System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::OrdinalIgnoreCase)
 @(
-    ".git", ".svn", ".hg", ".idea", ".vscode", ".vs", ".settings",
+    ".agents", ".agent", ".git", ".svn", ".hg", ".idea", ".vscode", ".vs", ".settings",
     "node_modules", "bower_components", "__pycache__", "pycache",
     "venv", ".venv", "env", ".tox", ".pytest_cache",
     "target", "build", "dist", "out", "bin", "obj",
