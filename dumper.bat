@@ -22,7 +22,7 @@ $excludedDirs = [System.Collections.Generic.HashSet[string]]::new([System.String
     "target", "build", "dist", "out", "bin", "obj",
     "packages", "vendor", "Pods", ".gradle", ".m2",
     ".next", ".nuxt", ".output", ".svelte-kit", ".astro", ".angular",
-    "DerivedData", "Release", "Debug", "Lib", "Include", "Scripts",
+    "DerivedData", "Release", "Debug", "Include", "Scripts",
     "site-packages", "dist-info", ".cache", ".turbo",
     ".parcel-cache", ".vite", "coverage", "tmp", "temp",
     ".temp", ".tmp", ".webpack", ".rollup.cache", ".serverless",
